@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Riff.App/Riff.App.csproj" />
+  <Project Path="Riff.Core/Riff.Core.csproj" />
+</Solution>
